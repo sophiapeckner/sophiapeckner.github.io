@@ -3,296 +3,145 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Your Name]</title>
-  <meta name="description" content="[One sentence about you and your work.]">
+  <title>Sophia Peckner | Computer Science</title>
+  <meta name="description" content="Sophia Peckner is a Cal Poly computer science student interested in software engineering and data science.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- =====================================================================
-       HOW TO USE THIS FILE
-       1. Replace everything in [square brackets] with your own text.
-       2. Replace every href="insert.link" with a real link.
-       3. Replace the placeholder images in assets/ with your own.
-       4. Delete any card or section you do not need. Copy a card to add one.
-       ===================================================================== -->
-
   <header class="site-header">
     <div class="container">
       <nav aria-label="Main">
-        <a class="site-title" href="#top">[Your Name]</a>
+        <a class="site-title" href="#top">Sophia Peckner</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#courses">Courses</a>
-        <a href="insert.link">GitHub</a>
-        <a href="insert.link">LinkedIn</a>
-        <a href="insert.link">Resume</a>
+        <a href="https://github.com/sophiapeckner">GitHub</a>
+        <a href="https://www.linkedin.com/in/sophia-peckner/">LinkedIn</a>
       </nav>
     </div>
   </header>
 
   <main id="top" class="container">
-
     <section class="intro" aria-label="About">
       <div>
-        <p class="subtitle">[Major], [School]</p>
-        <h1>[Your Name]</h1>
-        <p class="lead">[One or two sentences about you.]</p>
-        <p>Email: <a href="mailto:you@example.edu">[you@example.edu]</a></p>
+        <p class="subtitle">Computer Science, Cal Poly San Luis Obispo</p>
+        <h1>Sophia Peckner</h1>
+        <p class="lead">I'm a computer science student interested in building software and using data to explore real-world questions. My experience spans cloud systems, computer vision, and data science.</p>
+        <p>Email: <a href="mailto:sophiapeckner@gmail.com">sophiapeckner@gmail.com</a></p>
       </div>
-      <img src="assets/placeholder-photo.svg" alt="[Your Name]" width="180" height="180">
+      <img src="assets/sophia-peckner.png" alt="Sophia Peckner" width="180" height="180">
     </section>
 
-    <!-- ================================ PROJECTS ================================ -->
     <section id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Projects</h2>
-
-      <!-- Highlight project: your final project goes here. -->
       <article class="highlight">
-        <img src="assets/placeholder-screenshot.svg" alt="[Describe your screenshot]">
+        <img src="assets/sleep-project.svg" alt="Moon and stars over a stylized sleep data chart">
         <div>
           <span class="label">Highlight</span>
-          <h3>[Project title]</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>[tool]</li><li>[tool]</li><li>[method]</li></ul>
-          <div class="links">
-            <a href="insert.link">Demo</a>
-            <a href="insert.link">Report</a>
-            <a href="insert.link">Code</a>
-          </div>
+          <h3>Don't Sleep On This</h3>
+          <p>In this group data science project, we explored how physical activity, heart rate, personality, and noise relate to sleep. I investigated whether physical activity predicts sleep duration; across the team, individual factors were generally weak predictors of sleep.</p>
+          <p>We presented our analyses on a website built with HTML, CSS, and JavaScript.</p>
+          <ul class="tags"><li>Python</li><li>Data analysis</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links"><a href="https://github.com/sophiapeckner/DontSleepOnThis">Project on GitHub</a></div>
         </div>
       </article>
 
       <h3>Other projects</h3>
       <div class="grid">
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Wrangling real-world tables</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>pandas</li><li>joins</li><li>group by</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS02 to DS04 notebook (HTML). Full analysis: your Lab 1 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
+          <h3>Data Wrangling: Population and Corruption</h3>
+          <p>Wrangled and combined country-level population and corruption data to explore questions across two datasets.</p>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>joins</li></ul>
+          <div class="spacer"></div><div class="links"><a href="notebooks/population-and-corruption.html">View notebook</a></div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Visualizing data</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>Altair</li><li>visual design</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS06 notebook (HTML). Full analysis: your Lab 2 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
+          <h3>Data Visualization: Cars and Fuel Efficiency</h3>
+          <p>Explored factors associated with car fuel efficiency using summary statistics, multivariate visualizations, and distance measures.</p>
+          <ul class="tags"><li>Altair</li><li>visualization</li><li>distance</li></ul>
+          <div class="spacer"></div><div class="links"><a href="notebooks/cars-and-fuel-efficiency.html">View notebook</a></div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Distance and similarity</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>distance metrics</li><li>scaling</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS07 and DS08 notebook (HTML). Full analysis: your Lab 3 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
+          <h3>Regression and KNN: Penguin Body Mass</h3>
+          <p>Used Palmer penguin measurements to explore prediction and explanation with regression and categorical features.</p>
+          <ul class="tags"><li>regression</li><li>KNN</li><li>one-hot encoding</li></ul>
+          <div class="spacer"></div><div class="links"><a href="notebooks/penguin-body-mass.html">View notebook</a></div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Text as data</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>bag of words</li><li>TF-IDF</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS09 notebook (HTML). Full analysis: your Lab 3 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
+          <h3>Model Selection and Evaluation: California Lawmakers</h3>
+          <p>Worked with Digital Democracy data to model lawmakers' ideology and speaking activity from advocacy group alignment scores.</p>
+          <ul class="tags"><li>model selection</li><li>regression</li><li>cross-validation</li></ul>
+          <div class="spacer"></div><div class="links"><a href="notebooks/california-lawmakers.html">View notebook</a></div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Exploring linear regressions</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>regression</li><li>one-hot encoding</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS11 and DS12 notebook (HTML). Full analysis: your Lab 4 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
+          <h3>Classification: Heart Disease Screening</h3>
+          <p>Explored classification of heart disease using clinical measurements, with attention to precision and recall.</p>
+          <ul class="tags"><li>classification</li><li>precision</li><li>recall</li></ul>
+          <div class="spacer"></div><div class="links"><a href="notebooks/heart-disease-screening.html">View notebook</a></div>
         </article>
         <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Evaluating models</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>train/test split</li><li>cross-validation</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS13 notebook (HTML). Full analysis: your Lab 5 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Tuning models with grid search</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>pipelines</li><li>grid search</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS14 and DS15 notebook (HTML). Full analysis: your Lab 5 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Classifying with nearest neighbors</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>KNN</li><li>precision and recall</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS16 notebook (HTML). Full analysis: your Lab 6 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Logistic regression and SVMs</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>logistic regression</li><li>SVM</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS17 notebook (HTML). Full analysis: your Lab 6 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Decision trees and random forests</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>decision trees</li><li>random forests</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS18 and the ensembles notebook notebook (HTML). Full analysis: your Lab 7 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Clustering with k-means</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>k-means</li><li>silhouette</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS19 and DS20 notebook (HTML). Full analysis: your Lab 8 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/thumbs/placeholder.svg" alt="[Describe your image]">
-          <h3>Hierarchical clustering and DBSCAN</h3>
-          <p>[2 to 3 sentences about this project.]</p>
-          <ul class="tags"><li>hierarchical</li><li>DBSCAN</li></ul>
-          <div class="spacer"></div>
-          <div class="links">
-            <!-- Notebook: your exported DS21 and DS22 notebook (HTML). Full analysis: your Lab 8 write-up. -->
-            <a href="insert.link">Notebook</a>
-            <a href="insert.link">Full analysis</a>
-          </div>
+          <h3>Decision Trees and Ensembles: Titanic Survival</h3>
+          <p>Applied decision trees and explored ensemble methods in a classification lab.</p>
+          <ul class="tags"><li>decision trees</li><li>ensembles</li><li>classification</li></ul>
+          <div class="spacer"></div><div class="links"><a href="notebooks/decision-trees.html">View notebook</a></div>
         </article>
       </div>
     </section>
 
-    <!-- =============================== EXPERIENCE =============================== -->
     <section id="experience" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Work experience</h2>
-
-      <div class="entry">
-        <div class="when">[Start] to [End]</div>
-        <div>
-          <h3>[Role]</h3>
-          <div class="where">[Organization], [City]</div>
-          <ul>
-            <li>[Responsibility or accomplishment]</li>
-            <li>[Responsibility or accomplishment]</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">[Start] to [End]</div>
-        <div>
-          <h3>[Role]</h3>
-          <div class="where">[Organization], [City]</div>
-          <ul>
-            <li>[Responsibility or accomplishment]</li>
-            <li>[Responsibility or accomplishment]</li>
-          </ul>
-        </div>
-      </div>
+      <div class="entry"><div class="when">Jan 2025 – Present</div><div>
+        <h3>Junior Developer</h3><div class="where">Amazon Web Services · San Luis Obispo, CA</div>
+        <ul>
+          <li>Owned end-to-end development of a canary test system, validating platform services across 90 regions per minute.</li>
+          <li>Delivered an ingestion health metric to 1,000+ customers and on-call engineers, improving system monitoring.</li>
+          <li>Prototyped an indexing service, uncovering scale gaps and defining a production design for 200,000 files per minute.</li>
+          <li>Expanded data analysis to merge results by adding 1,000 additional records per execution, enhancing accuracy.</li>
+          <li>Automated failure classification to distinguish customer from system issues, reducing ticket volume by 50%.</li>
+        </ul>
+      </div></div>
+      <div class="entry"><div class="when">Jul 2024 – Sep 2024</div><div>
+        <h3>Software Engineer Intern</h3><div class="where">United States Air Force · Layton, UT</div>
+        <ul>
+          <li>Increased fishing vessel class instances in the training dataset by 13%, boosting YOLOv8 detection accuracy by 7%.</li>
+          <li>Migrated to a server with 16 times greater compute, overcoming hardware limitations and accelerating training.</li>
+          <li>Redesigned camera testing with a scaled-down setup and remote capture, improving image quality validation.</li>
+          <li>Containerized the inference pipeline with Docker, streamlining deployment and testing.</li>
+        </ul>
+      </div></div>
+      <div class="entry"><div class="when">Jun 2022 – Aug 2022</div><div>
+        <h3>Data Science Research Assistant</h3><div class="where">University of Chicago · Chicago, IL</div>
+        <ul>
+          <li>Cleaned a 93,000-image training dataset, improving data quality and sample diversity.</li>
+          <li>Orchestrated Faster R-CNN and YOLOv5 training on HPC using Slurm, maximizing training throughput.</li>
+          <li>Determined the optimal scheduling strategy to increase training cycles, raising model accuracy.</li>
+        </ul>
+      </div></div>
     </section>
 
-    <!-- ================================= SKILLS ================================= -->
     <section id="skills" aria-labelledby="skills-heading">
       <h2 id="skills-heading">Skills</h2>
       <div class="skills">
-        <div>
-          <h3>Programming</h3>
-          <ul class="tags"><li>Python</li><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>Altair</li><li>Jupyter / Colab</li><li>HTML and CSS</li></ul>
-        </div>
-        <div>
-          <h3>Data preparation</h3>
-          <ul class="tags"><li>cleaning</li><li>joins</li><li>group by</li><li>feature scaling</li><li>one-hot encoding</li><li>text vectorization</li></ul>
-        </div>
-        <div>
-          <h3>Modeling</h3>
-          <ul class="tags"><li>linear regression</li><li>k-nearest neighbors</li><li>logistic regression</li><li>SVMs</li><li>decision trees</li><li>random forests</li></ul>
-        </div>
-        <div>
-          <h3>Evaluation and clustering</h3>
-          <ul class="tags"><li>cross-validation</li><li>grid search</li><li>precision and recall</li><li>k-means</li><li>hierarchical clustering</li><li>DBSCAN</li></ul>
-        </div>
-        <div>
-          <h3>Communication</h3>
-          <ul class="tags"><li>data visualization</li><li>written reports</li><li>presentations</li></ul>
-        </div>
-        <div>
-          <h3>Other</h3>
-          <ul class="tags"><li>[skill]</li><li>[skill]</li></ul>
-        </div>
+        <div><h3>Programming</h3><ul class="tags"><li>Python</li><li>Java</li><li>C</li><li>JavaScript</li><li>SQL</li><li>HTML and CSS</li></ul></div>
+        <div><h3>Software and cloud</h3><ul class="tags"><li>AWS</li><li>Docker</li><li>React</li><li>Node.js</li><li>Firebase</li><li>Git</li><li>CI/CD</li></ul></div>
+        <div><h3>Data science</h3><ul class="tags"><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>Altair</li><li>Jupyter</li><li>data visualization</li></ul></div>
+        <div><h3>Modeling</h3><ul class="tags"><li>regression</li><li>classification</li><li>cross-validation</li><li>clustering</li><li>computer vision</li><li>YOLO</li></ul></div>
       </div>
     </section>
-
-    <!-- ================================= COURSES ================================ -->
     <section id="courses" aria-labelledby="courses-heading">
       <h2 id="courses-heading">Courses taken</h2>
       <ul class="courses">
-        <li><span class="code">DATA 3301</span> Introduction to Data Science (Fall 2026)
-          <span class="what">Data wrangling, visualization, distance and text, regression, classification, model evaluation, clustering</span></li>
-        <li><span class="code">[Course code]</span> [Course title] ([Term])
-          <span class="what">[Topics]</span></li>
-        <li><span class="code">[Course code]</span> [Course title] ([Term])
-          <span class="what">[Topics]</span></li>
+        <li><span class="code">DATA 3301</span> Introduction to Data Science <span class="what">Data preparation, visualization, regression, classification, and clustering</span></li>
+        <li><span class="code">CSC 364</span> Networks &amp; Distributed Computing <span class="what">Network communication, protocols, and distributed systems</span></li>
+        <li><span class="code">CSC 453</span> Operating Systems <span class="what">Processes, memory management, concurrency, and operating system design</span></li>
+        <li><span class="code">CSC 321</span> Computer Security <span class="what">Security principles, vulnerabilities, and protecting computer systems</span></li>
+        <li><span class="code">CSC 365</span> Databases <span class="what">Data modeling, relational databases, and SQL</span></li>
+        <li><span class="code">CSC 357</span> Systems Programming <span class="what">Low-level programming, memory, and system interfaces</span></li>
+        <li><span class="code">CSC 203</span> Object-Oriented Programming <span class="what">Classes, abstraction, inheritance, and software design</span></li>
+        <li><span class="code">CSC 202 / CSC 349</span> Data Structures &amp; Algorithms <span class="what">Core data structures, algorithm design, and complexity</span></li>
       </ul>
     </section>
-
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>[Your Name], [Year]</p>
-    </div>
-  </footer>
-
+  <footer class="site-footer"><div class="container"><p>Sophia Peckner</p></div></footer>
 </body>
 </html>

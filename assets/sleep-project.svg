@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Don't Sleep On This</title>
+  <desc id="desc">A moon and stars above an abstract sleep data chart.</desc>
+  <rect width="720" height="480" rx="12" fill="#172d29"/>
+  <circle cx="561" cy="131" r="65" fill="#e4c677"/>
+  <circle cx="589" cy="108" r="61" fill="#172d29"/>
+  <g fill="#e4c677"><circle cx="440" cy="76" r="3"/><circle cx="639" cy="222" r="4"/><circle cx="485" cy="207" r="2.5"/><path d="M664 65v20m-10-10h20M395 152v14m-7-7h14" stroke="#e4c677" stroke-width="2"/></g>
+  <text x="48" y="78" fill="#c9d9c7" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">DATA SCIENCE PROJECT</text>
+  <text x="48" y="150" fill="#fffdf2" font-family="Georgia, serif" font-size="49" font-weight="700">Don't Sleep</text>
+  <text x="48" y="210" fill="#fffdf2" font-family="Georgia, serif" font-size="49" font-weight="700">On This</text>
+  <text x="49" y="258" fill="#c9d9c7" font-family="Arial, sans-serif" font-size="18">Exploring the data behind sleep</text>
+  <path d="M48 399 C105 392 120 325 175 349 S244 401 297 354 S369 318 422 343 S490 391 545 334 S625 315 672 293" fill="none" stroke="#e4c677" stroke-width="5" stroke-linecap="round"/>
+  <path d="M48 424 H672" stroke="#739087" stroke-width="2"/>
+  <g fill="#e4c677"><circle cx="175" cy="349" r="5"/><circle cx="297" cy="354" r="5"/><circle cx="422" cy="343" r="5"/><circle cx="545" cy="334" r="5"/></g>
+</svg>
